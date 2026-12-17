@@ -1,33 +1,44 @@
+STATUS: DISCONTINUED (January 2027 competition project - stopped due to time constraints and shifting priorities)
+
 /history-website
+├── README.md
 ├── assets
-│   ├── images
-│   │   ├── documents
-│   │   ├── flags
-│   │   ├── maps
-│   │   └── personalities
-│   │       ├── gavril-banulescu-bodoni.jpg
-│   │       ├── grigore-vieru.jpg
-│   │       ├── ion-inculet.jpg
-│   │       └── pantelimon-halippa.jpg
-│   └── videos
+│   └── images
+│       └── personalities
+│           ├── alexei-mateevici.jpg
+│           ├── bogdan-petriceicu-hasdeu.jpg
+│           ├── constantin-stere.jpg
+│           ├── gavriil-banulescu-bodoni.jpg
+│           ├── grigore-vieru.jpg
+│           ├── ion-inculet.jpg
+│           ├── pantelimon-halippa.jpg
+│           └── pavel-crusevan.jpg
 ├── index.html
 ├── pages
-│   ├── cronologie
-│   │   ├── 1812-1918.html
-│   │   ├── 1812.html
-│   │   ├── 1918-1939.html
-│   │   ├── 1939-1944.html
-│   │   ├── 1945-1991.html
-│   │   └── 1991-2026.html
-│   └── personalities
-│       └── ion-inculet.html
-├── README.md
+│   ├── cronologie
+│   │   ├── 1812.html
+│   │   ├── 1813-1918.html
+│   │   ├── 1918-1939.html
+│   │   ├── 1939-1944.html
+│   │   ├── 1945-1991.html
+│   │   └── 1991-2026.html
+│   └── personalities
+│       ├── alexei-mateevici.html
+│       ├── bogdan-petriceicu-hasdeu.html
+│       ├── constantin-stere.html
+│       ├── gavriil-banulescu-bodoni.html
+│       ├── grigore-vieru.html
+│       ├── ion-inculet.html
+│       ├── pantelimon-halippa.html
+│       └── pavel-crusevan.html
 ├── scripts
-│   ├── nav.js
-│   └── timeline.js
+│   ├── hamburger.js
+│   ├── sidebar.js
+│   └── timeline.js
 ├── style
-│   ├── sidebar.css
-│   └── style.css
+│   ├── personalities.css
+│   ├── sidebar.css
+│   └── style.css
 └── web_site-structure.txt
 
-13 directories, 18 files
+9 directories, 31 files
